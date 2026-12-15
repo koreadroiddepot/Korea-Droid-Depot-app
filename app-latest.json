@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "com.example.c25_controller",
-  "version": "1.2.10",
-  "version_code": 15,
-  "apk_url": "https://github.com/koreadroiddepot/Korea-Droid-Depot-app/releases/download/v1.2.10/Korea-Droid-Depot-1.2.10.apk",
-  "sha256": "1b6a033fee9c59b39dd03be825cdcb2c471530b0e2b5839716885ea97a8709e8",
-  "size_bytes": 58348953,
+  "version": "1.3.0-beta.1",
+  "version_code": 16,
+  "apk_url": "https://github.com/koreadroiddepot/Korea-Droid-Depot-app/releases/download/v1.3.0-beta.1/Korea-Droid-Depot-1.3.0-beta.1.apk",
+  "sha256": "f9615854bb71155e0cbd23c6e93c5ac308211d7fc09fecea36016c5555e79fc7",
+  "size_bytes": 59694641,
   "min_sdk": 24,
-  "notes": "Mandalorian engage LEDs now flash twice per second with firmware 0.11.10.\nThe settings screen shows the installed app version.\nImproves Bluetooth reconnection after a C25 power cycle.\nKeep existing audio pack 1.1.0 and update the firmware for the new LED pattern."
+  "notes": "E-11D · BETA"
 }
