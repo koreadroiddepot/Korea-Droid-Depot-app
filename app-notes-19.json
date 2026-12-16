@@ -1,0 +1,10 @@
+{
+  "version": "1.3.0-beta.2",
+  "version_code": 19,
+  "sha256": "4c6c42063bdf392b08a5cef692c1d08ab4d4d72b85f309a7b1bc88223d40abfe",
+  "notes": {
+    "ko": "시험 버전\n\nE-11D 펌웨어 1.0.1부터는 코드나 버튼 없이 연결돼요. 먼저 연결한 휴대폰 한 대만 사용할 수 있어요. 다른 휴대폰에서 쓰려면 기존 연결을 해제한 뒤 다시 검색하세요.\n\n펌웨어 1.0.0에는 기존 코드가 필요해요. Wi-Fi 프로필을 보내려면 앱과 펌웨어를 모두 업데이트하세요.",
+    "en": "Beta release\n\nE-11D firmware 1.0.1 connects without a code or button. Only the first phone can use the device. Disconnect that phone before scanning from another.\n\nFirmware 1.0.0 still needs its original code. Update both the app and firmware before sending a Wi-Fi profile.",
+    "ja": "試験版\n\nE-11D のファームウェア 1.0.1 ではコード入力やボタン操作は不要です。最初に接続した端末1台だけが使用できます。別の端末を使うには、接続を解除してから再検索してください。\n\n1.0.0 には従来のコードが必要です。Wi-Fi 設定を送る前にアプリとファームウェアを更新してください。"
+  }
+}
