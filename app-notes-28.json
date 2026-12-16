@@ -1,0 +1,10 @@
+{
+  "version": "1.3.0-beta.5",
+  "version_code": 28,
+  "sha256": "dc2e8f776aba2a7ef20cc50c5a5826bb5089e63c9d5a95670fd5d71e9a369fac",
+  "notes": {
+    "ko": "시험 버전\n\nBLE 명령 전송이 늦어질 때 연달아 누른 효과음 입력이 누락되는 문제를 수정했어요.\n\n보드 펌웨어 1.0.5는 별도로 설치할 수 있어요. 일반 효과음이 끝날 무렵 다시 탭하면 그 입력을 다음 재생에 반영해요. 디지털 피크 상한은 28%이며 과열음과 냉각음 연출도 계속 지원해요.",
+    "en": "Beta release\n\nFixed an issue where taps made in quick succession could be missed when BLE writes were delayed.\n\nBoard firmware 1.0.5 is installed separately. A tap near the end of ordinary playback can start the next sound once playback finishes. The digital peak limit is 28%, and the overheat and cool-down sound effects are still available.",
+    "ja": "試験版\n\nBLE の書き込みが遅れた際に、続けてタップした入力が抜けることがある問題を修正しました。\n\n基板のファームウェア 1.0.5 は別途インストールします。通常の効果音が終わる間際のタップを、次の再生に反映します。デジタルピークの上限は 28% で、過熱と冷却の効果音も引き続き使えます。"
+  }
+}
