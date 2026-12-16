@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "package": "com.example.c25_controller",
+  "version": "1.2.9-restore.4",
+  "version_code": 27,
+  "apk_url": "https://github.com/koreadroiddepot/Korea-Droid-Depot-app/releases/download/v1.3.0-beta.4/Korea-Droid-Depot-1.2.9-restore.4.apk",
+  "sha256": "8061333d899ef52ec278e8b15d1a1e9cc03f1112cd2b49ff9ce58415e7f0f494",
+  "size_bytes": 58348957,
+  "min_sdk": 24,
+  "notes": "KDD · 1.2.9"
+}
