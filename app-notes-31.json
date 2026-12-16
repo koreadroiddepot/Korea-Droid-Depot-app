@@ -1,0 +1,10 @@
+{
+  "version": "1.3.0-beta.6",
+  "version_code": 31,
+  "sha256": "a869a12c3a4d1b14df44b5256a8c70231e37fb8bc4a5553ee77f3bd0c7c6902b",
+  "notes": {
+    "ko": "시험 버전\n\nESP에 USB 전원을 연결해 블루투스로 먼저 접속해도, 나중에 배터리 전원을 켜면 앱이 E-11D의 전원 상태를 자동으로 갱신해요.\n\n이 기능을 사용하려면 보드 펌웨어 1.0.7을 별도로 설치해 주세요. 전원이 들어와도 효과음은 자동으로 재생되지 않아요. 재생하려면 트리거를 다시 눌러 주세요.",
+    "en": "Beta release\n\nIf you power the ESP over USB and connect via Bluetooth first, the app now refreshes the E-11D power status automatically when you switch on battery power.\n\nThis feature requires a separate installation of board firmware 1.0.7. Sound effects won’t play automatically when power returns. Tap the trigger again to play a sound.",
+    "ja": "試験版\n\nESP に USB で給電して先に Bluetooth で接続した場合も、後からバッテリー電源を入れると、アプリが E-11D の電源状態を自動で更新します。\n\nこの機能を使うには、基板のファームウェア 1.0.7 を別途インストールしてください。電源が入っても効果音は自動再生されません。再生するにはトリガーをもう一度タップしてください。"
+  }
+}
