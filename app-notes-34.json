@@ -1,0 +1,10 @@
+{
+  "version": "1.3.0-beta.7",
+  "version_code": 34,
+  "sha256": "a3cd9609cf219417d72008447b3a943ab051833db9b04cb2c7db64bc55a693ed",
+  "notes": {
+    "ko": "시험 버전\n\nE-11D 트리거를 누르고 뗄 때 버튼 모양만 바뀌어요. 재생할 때마다 뜨던 안내 문구를 없앴어요.\n\n보드 펌웨어 1.0.9를 별도로 설치하면 효과음 화면을 열 때 오디오를 미리 준비해 첫 소리의 지연을 줄여요. 한동안 사용하지 않으면 절전을 위해 준비를 해제해요. 이전 펌웨어에서도 트리거를 사용할 수 있어요.",
+    "en": "Beta release\n\nThe E-11D trigger now shows a simple pressed or released state. Playback messages no longer appear on every tap.\n\nInstall board firmware 1.0.9 separately to prepare audio when you open Sound effects. This reduces the delay before the first sound. The board leaves standby after a period of inactivity to save power. The trigger still works with older firmware.",
+    "ja": "試験版\n\nE-11D のトリガーを押したときと離したときは、ボタンの見た目だけが変わります。再生のたびに表示していた案内を削除しました。\n\n基板のファームウェア 1.0.9 を別途インストールすると、効果音の画面を開いた時点で再生の準備を始め、最初の音が出るまでの遅れを短くします。しばらく操作しないと節電のため待機を解除します。以前のファームウェアでもトリガーを使えます。"
+  }
+}
