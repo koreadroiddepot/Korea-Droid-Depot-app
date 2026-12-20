@@ -1,0 +1,10 @@
+{
+  "version": "1.3.0-beta.8",
+  "version_code": 37,
+  "sha256": "bb600c50cd6a3429e5c563ac9d616f7a272628174a2cbfa654f1cf9e971cc8c6",
+  "notes": {
+    "ko": "시험 버전\n\nE-11D에서 연속 30번째 발사 뒤 과열음이 시작되는 타이밍을 조정했어요. 디지털 피크 상한은 28%로 유지해요.\n\nCN6에 연결한 트리거를 사용할 수 있고, 3mm LED의 상시 밝기를 한꺼번에 조절할 수 있어요. 발사용·과열용 WS2812는 한 줄에 15개가 기본이에요. 줄마다 길이를 설정하고 소리 없이 1초씩 시험할 수 있어요.\n\n보드 펌웨어 1.0.10을 별도로 설치해 주세요. 업데이트해도 트리거와 조명이 자동으로 켜지지 않아요.",
+    "en": "Beta release\n\nWe adjusted when the E-11D overheat sound starts after the 30th consecutive shot. The digital peak limit stays at 28%.\n\nYou can use a physical trigger connected to CN6 and set a shared steady brightness for the 3 mm LEDs. The firing and overheat WS2812 strips default to 15 LEDs each. Set each strip’s length and test it silently for one second.\n\nInstall board firmware 1.0.10 separately. Updating does not automatically enable the trigger or lights.",
+    "ja": "試験版\n\nE-11D で連射の 30 発目の後に過熱音が鳴り始めるタイミングを調整しました。デジタルピークの上限は 28% のままです。\n\nCN6 に接続したトリガーを使用でき、3 mm LED の常時点灯の明るさをまとめて調整できます。発射用と過熱用の WS2812 は各列 15 個が初期値です。列ごとに長さを設定し、無音で 1 秒ずつテストできます。\n\n基板のファームウェア 1.0.10 を別途インストールしてください。更新してもトリガーと照明は自動で有効になりません。"
+  }
+}

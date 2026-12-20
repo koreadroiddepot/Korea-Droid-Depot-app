@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "package": "com.example.c25_controller",
-  "version": "1.3.0-beta.7",
-  "version_code": 34,
-  "apk_url": "https://github.com/koreadroiddepot/Korea-Droid-Depot-app/releases/download/v1.3.0-beta.7/Korea-Droid-Depot-1.3.0-beta.7.apk",
-  "sha256": "a3cd9609cf219417d72008447b3a943ab051833db9b04cb2c7db64bc55a693ed",
-  "size_bytes": 59956321,
+  "version": "1.3.0-beta.8",
+  "version_code": 37,
+  "apk_url": "https://github.com/koreadroiddepot/Korea-Droid-Depot-app/releases/download/v1.3.0-beta.8/Korea-Droid-Depot-1.3.0-beta.8.apk",
+  "sha256": "bb600c50cd6a3429e5c563ac9d616f7a272628174a2cbfa654f1cf9e971cc8c6",
+  "size_bytes": 60038481,
   "min_sdk": 24,
   "notes": "E-11D · BETA"
 }
